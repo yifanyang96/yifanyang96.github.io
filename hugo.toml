@@ -1,0 +1,19 @@
+baseURL = 'https://yifanyang96.github.io/'
+locale = 'zh-CN'
+title = 'YWV'
+theme = 'paper'
+[params]
+  # color style
+  color = 'linen'                           # linen, wheat, gray, light
+
+  # header social icons
+  twitter = 'yifanyang96'               # twitter.com/YOUR_TWITTER_ID
+  github = 'yifanyang96'                 # github.com/YOUR_GITHUB_ID
+
+  # home page profile
+  avatar = "yifanyang96@outlook.com"                 # gravatar email or image url
+  name = 'yifanyang96'
+  bio = 'yifanyang96'
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

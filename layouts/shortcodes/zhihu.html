@@ -1,0 +1,9 @@
+{{ $url := .Get "url" }}
+{{ $title := .Get "title" | default "知乎回答" }}
+{{ $desc := .Get "desc" | default "点击查看知乎上的完整回答" }}
+
+<a class="zhihu-card" href="{{ $url }}" target="_blank" rel="noopener noreferrer">
+  <div class="zhihu-card-title">{{ $title }}</div>
+  <div class="zhihu-card-desc">{{ $desc }}</div>
+  <div class="zhihu-card-meta">知乎 Zhihu</div>
+</a>

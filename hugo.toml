@@ -1,7 +1,7 @@
 baseURL = 'https://yifanyang96.github.io/'
 locale = 'zh-CN'
 title = 'YWV'
-theme = 'paper'
+theme = 'hugo-paper'
 [params]
   # color style
   color = 'linen'                           # linen, wheat, gray, light

@@ -2,6 +2,7 @@
 date = '2026-06-20T19:49:00+08:00'
 draft = false
 title = 'YWV 2 - 影'
+tags = ['YWV']
 +++
 “如何评价linksphotograph”
 

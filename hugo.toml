@@ -17,3 +17,12 @@ theme = 'hugo-paper'
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+[[menus.main]]
+  name = "标签"
+  pageRef = "/tags"
+  weight = 30
+[markup.goldmark.renderer]
+  unsafe = true

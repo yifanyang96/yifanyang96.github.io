@@ -1,0 +1,31 @@
+{{ define "main" }}
+<style>
+  .tags-page li a {
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  .tags-page li {
+    margin-bottom: 12px;
+  }
+
+  .tags-page li span {
+    font-size: 16px;
+  }
+</style>
+
+<section class="tags-page">
+  <h1>{{ .Title }}</h1>
+
+  <ul>
+    {{ range .Data.Terms.Alphabetical }}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">
+          {{ .Page.LinkTitle }}
+        </a>
+        <span>({{ .Count }})</span>
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

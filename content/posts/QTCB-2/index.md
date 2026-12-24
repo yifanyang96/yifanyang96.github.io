@@ -5,13 +5,15 @@ title = 'QuantTradingCookbook 2 - PNL Calculation'
 tags = ['QuantTradingCookbook']
 +++
 
+# 业务背景
+
 1. 交易员需要监控实时交易状态
 2. 每日复盘
 3. 策略依赖实时交易状态以及历史的交易指标数据
 
 由于 PNL（净利润）是指标中最重要的一个，我们简单地将指标的集合统称为 PNL。实时计算 PNL 的服务称为 PNL Realtime Service，计算每日 PNL 结算状态的服务称为 PNL Settle Service。
 
-# 设计
+# 设计与实现
 
 ## PNL 字段
 

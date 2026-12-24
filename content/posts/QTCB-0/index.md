@@ -1,7 +1,7 @@
 +++
 date = '2026-12-15T15:57:39+08:00'
 draft = false
-title = 'QuantTradingCookbook 0 - MetaService'
+title = 'QuantTradingCookbook 0 - Meta Service'
 tags = ['QuantTradingCookbook']
 +++
 

@@ -5,6 +5,8 @@ title = 'QuantTradingCookbook 3 - Colo Ctrl Service'
 tags = ['QuantTradingCookbook']
 +++
 
+# 业务背景
+
 之前在 MetaService 中提到，pid 的概念是从实际运行的策略程序而来的。我们称策略程序所在的机器为 colo 机，在高频交易场景下，指的是券商/期货公司机房内的机器（行情接收和交易指令发送会更快）；当然也可以跑在任意的云服务器上。
 
 1. 策略程序需要各种各样的参数，交易员也需要在盘中实时调整策略的参数
